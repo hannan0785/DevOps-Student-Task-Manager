@@ -22,14 +22,14 @@
     {% for task in tasks %}
     <div class="task">
         <span>
-            {% if task.completed %}
+            {% if task.status == 'completed' %}
                 <del>{{ task.title }}</del>
             {% else %}
                 {{ task.title }}
             {% endif %}
         </span>
 
-        {% if not task.completed %}
+        {% if task.status != 'completed' %}
         <a href="/complete/{{ task.id }}">Complete</a>
         {% endif %}
 
