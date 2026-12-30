@@ -1,17 +1,21 @@
+
 {
-	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "devops-student-task-manager",
-	"main": "src/worker.py",
-	"compatibility_date": "2026-12-30",
-	"compatibility_flags": [
-		"python_workers"
-	],
-	"d1_databases": [
-		{
-			"binding": "student_task_manager_db",
-			"database_name": "student-task-manager-db",
-			"database_id": "f46d2fc0-f6c5-4ba7-8b23-672b959f11a0",
-			"remote": true
-		}
-	]
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "devops-student-task-manager",
+  "main": "worker.py",
+  "compatibility_date": "2026-12-30",
+  "compatibility_flags": [
+    "python_workers"
+  ],
+  "assets": {
+    "directory": "./public"
+  },
+  "d1_databases": [
+    {
+      "binding": "student_task_manager_db",
+      "database_name": "student-task-manager-db",
+      "database_id": "f46d2fc0-f6c5-4ba7-8b23-672b959f11a0",
+      "remote": true
+    }
+  ]
 }

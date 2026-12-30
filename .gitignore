@@ -5,3 +5,15 @@ tasks.db
 .env
 .DS_Store
 .pytest_cache/
+# Cloudflare generated files
+.wrangler/
+python_modules/
+# Python environments
+.venv/
+.venv-workers/
+
+# Generated files
+.pylock/
+.venv/
+.venv-workers/
+pylock.toml
